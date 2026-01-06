@@ -1,0 +1,252 @@
+[
+  {
+    "name": "_ga",
+    "value": "GA1.1.430963393.1766493776",
+    "domain": ".gi7.ir",
+    "path": "/",
+    "expires": 1801391841.278299,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "najva_token",
+    "value": "f5b09ee1-023e-479c-baef-ab811786ca4c",
+    "domain": ".najva.com",
+    "path": "/",
+    "expires": 1801053778.43657,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "analytics_token",
+    "value": "c650bae0-bcbb-b629-bc88-2905a8863084",
+    "domain": "gi7.ir",
+    "path": "/",
+    "expires": 1798367844,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_yngt_iframe",
+    "value": "1",
+    "domain": "gi7.ir",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_yngt",
+    "value": "01KD5KH81AA4FXH3TMNTN4K72A",
+    "domain": ".yektanet.com",
+    "path": "/",
+    "expires": 1801391886.844927,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_yngt",
+    "value": "01KD5KH82F6Z89BN8G761WQPVP",
+    "domain": "gi7.ir",
+    "path": "/",
+    "expires": 1769085779,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "MUID",
+    "value": "16F44D564E8766CF1AB15B9D4FE66783",
+    "domain": ".bing.com",
+    "path": "/",
+    "expires": 1800189779.708658,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MR",
+    "value": "0",
+    "domain": ".c.bing.com",
+    "path": "/",
+    "expires": 1767098579.708862,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "SRM_B",
+    "value": "16F44D564E8766CF1AB15B9D4FE66783",
+    "domain": ".c.bing.com",
+    "path": "/",
+    "expires": 1800527845.185938,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MUID",
+    "value": "16F44D564E8766CF1AB15B9D4FE66783",
+    "domain": ".clarity.ms",
+    "path": "/",
+    "expires": 1800189779.832045,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MR",
+    "value": "0",
+    "domain": ".c.clarity.ms",
+    "path": "/",
+    "expires": 1767098579.832205,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "g7_token",
+    "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIwOTE0MzcyMzU3NiIsInBob25lIjoiMDkxNDM3MjM1NzYiLCJyb2xlcyI6Itin2K_ZhduM2YYg2qnZhCBST0xFX0dFVF9USUNLRVRTX0xJU1QgR0VUX0NBU1RTX0xJU1QgR0VUX0NBU1QgQ1JFQVRFX0NBU1QgVVBEQVRFX0NBU1QgREVMRVRFX0dFTlJFIEdFVF9DSU5FTUFTX0xJU1QgR0VUX0NJTkVNQSBHRVRfR0VOUkVTX0xJU1QgR0VUX0dFTlJFIENSRUFURV9HRU5SRSBVUERBVEVfR0VOUkUgREVMRVRFX0dFTlJFIEdFVF9TSE9XU19MSVNUIEdFVF9TSE9XIENSRUFURV9TSE9XIFVQREFURV9TSE9XIERFTEVURV9TSE9XIEdFVF9TSE9XX1RZUEVfTElTVCBDUkVBVEVfU0hPV19UWVBFIFVQREFURV9TSE9XX1RZUEUgREVMRVRFX1NIT1dfVFlQRSBHRVRfU0hPV19UWVBFIEdFVF9TUEVDSUFMX1RBR19DQVRFR09SSUVTX0xJU1QgR0VUX1NQRUNJQUxfVEFHX0NBVEVHT1JZIE1BU1RFUiBST0xFX0NBTkNFTF9USUNLRVQgR0VUX0FMTF9ESVNDT1VOVFMgQ1JFQVRFX0RJU0NPVU5UIEdFVF9ESVNDT1VOVCBVUERBVEVfRElTQ09VTlQiLCJ0eXBlIjoiQ1VTVE9NRVIiLCJpYXQiOjE3NjY0OTM1ODAsImV4cCI6MTc5ODAyOTU4MH0.wuR2P8OinD2qb0EgYaQdbYdnDxgSV7kDVRJeLKAlW7PNJE5owC3qnKOy-dSNyshYZR2Yye69UkCr26mUDX835w",
+    "domain": ".gi7.ir",
+    "path": "/",
+    "expires": 1782045798,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "g7_r_token",
+    "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIwOTE0MzcyMzU3NiIsInR5cGUiOiJDVVNUT01FUiIsInBob25lIjoiMDkxNDM3MjM1NzYiLCJpYXQiOjE3NjY0OTM1ODAsImV4cCI6MTc5ODAyOTU4MH0.q8CAtP_edZnToxtuS-oNJq0u2-QUczP4QnrzV7SYwwsXV2-ZusOLUvnfpdHo0MnQ7y0XT77dKr-Jnuk9ph1LWg",
+    "domain": ".gi7.ir",
+    "path": "/",
+    "expires": 1782045798,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "analytics_global_token",
+    "value": "01KD5KH81AA4FXH3TMNTN4K72A",
+    "domain": ".yektanet.com",
+    "path": "/",
+    "expires": 1801391886.844826,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "gearbox_ad_token",
+    "value": "01KD5KH81AA4FXH3TMNTN4K72A",
+    "domain": ".yektanet.com",
+    "path": "/",
+    "expires": 1801391886.844892,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CLID",
+    "value": "6775b5ca9f9c4e54b1e2820fd69f7cfa.20251223.20261227",
+    "domain": "www.clarity.ms",
+    "path": "/",
+    "expires": 1798367842.135173,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_clck",
+    "value": "g7koll%5E2%5Eg27%5E0%5E2183",
+    "domain": ".gi7.ir",
+    "path": "/",
+    "expires": 1798367843,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "analytics_session_token",
+    "value": "21a10647-50e9-f367-185a-758843896c94",
+    "domain": "gi7.ir",
+    "path": "/",
+    "expires": 1766833696,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "yektanet_session_last_activity",
+    "value": "12/27/2025",
+    "domain": "gi7.ir",
+    "path": "/",
+    "expires": 1766918296,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "yektanet_token",
+    "value": "01KD5KH81AA4FXH3TMNTN4K72A",
+    "domain": ".najva.com",
+    "path": "/",
+    "expires": 1801391845.214618,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "SM",
+    "value": "C",
+    "domain": ".c.clarity.ms",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ANONCHK",
+    "value": "0",
+    "domain": ".c.clarity.ms",
+    "path": "/",
+    "expires": 1766832445.289361,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_clsk",
+    "value": "amhuvc%5E1766831888280%5E5%5E1%5Eq.clarity.ms%2Fcollect",
+    "domain": ".gi7.ir",
+    "path": "/",
+    "expires": 1766918288,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_F61TB14X9H",
+    "value": "GS2.1.s1766831841$o2$g1$t1766831899$j2$l0$h0",
+    "domain": ".gi7.ir",
+    "path": "/",
+    "expires": 1801391899.073343,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_X2NWB81342",
+    "value": "GS2.1.s1766831841$o2$g1$t1766831899$j2$l0$h0",
+    "domain": ".gi7.ir",
+    "path": "/",
+    "expires": 1801391899.077783,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]
